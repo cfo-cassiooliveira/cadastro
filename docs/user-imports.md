@@ -4,7 +4,7 @@ Como o Cadastro cria centenas ou milhares de acessos a partir de uma planilha CS
 ninguém e sem dado pessoal em log. Este documento serve a quem entra no projeto e a quem quer entender as decisões de engenharia.
 
 Detalhes de implementação e regras que não podem regredir: [reference.md](reference.md) · decisões: [ADR-0007](adr/0007-esquema-import-no-banco-do-legado.md),
-[ADR-0009](adr/0009-consumidor-no-processo-da-api.md) · especificação e plano (repositório `rabbitmq`): `docs/specs/002-uso-pelos-projetos/`.
+[ADR-0009](adr/0009-consumidor-no-processo-da-api.md) · resumo da especificação (repositório `rabbitmq`): `docs/specs/002-uso-pelos-projetos/summary.md`.
 
 ## O problema
 
@@ -206,7 +206,7 @@ Configuração (`ImportRetention:*`): `Enabled` (padrão `true`), `IntervalMinut
 ## Resultado do E2E real
 
 Stack real, sem mocks e sem Testcontainers; dados 100% fictícios. Execução de referência: 11 testes, todos passaram, 13,6 min
-(relatório completo em `docs/specs/002-uso-pelos-projetos/e2e-report.md` do repositório `rabbitmq`).
+([relatório completo](https://github.com/cfo-cassiooliveira/rabbitmq/blob/12fb262/docs/specs/002-uso-pelos-projetos/e2e-report.md)).
 
 | Verificação | Resultado |
 |---|---|

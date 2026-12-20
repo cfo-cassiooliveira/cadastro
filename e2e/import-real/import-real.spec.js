@@ -1,6 +1,6 @@
 // E1 (spec 002): importação em lote 1x1 de PONTA A PONTA com a stack real (BFF, ClamAV, SQL Server, RabbitMQ, Keycloak,
 // Mailpit, Legado). Sem mocks. Roda no host por scripts/e2e-import.sh. Todos os dados são fictícios (ver support/csv.js).
-// Resultados numéricos vão para <out>/results.json (alimenta o e2e-report.md).
+// Resultados numéricos vão para <out>/results.json (alimenta o resultado em docs/user-imports.md).
 const fs = require("node:fs");
 const path = require("node:path");
 const { randomBytes, createHash } = require("node:crypto");

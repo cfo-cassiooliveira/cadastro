@@ -60,7 +60,7 @@ da connection string; o código não muda, porque nada depende do banco do Legad
   autentica o servidor).
 - **Dado pessoal retido em linha com erro**: os dados cifrados ficam até o job de limpeza ou 90 dias do fim do lote
   (`ReportExpiresAtUtc`). Sem o job, ficariam indefinidamente: por isso o job de limpeza é obrigatório antes da
-  produção (tarefa rastreada em `tasks.md` da spec 002).
+  produção (tarefa rastreada na spec 002).
 - **Rotação da chave**: linhas antigas só decifram e só têm índice recalculável enquanto a chave da versão gravada
   continuar configurada; remover `k1` antes de esgotar a retenção torna essas linhas ilegíveis (falha explícita).
 
