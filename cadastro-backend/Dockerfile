@@ -1,12 +1,12 @@
 # API do cadastro (BFF). Contexto de build: raiz do repositório (Directory.*.props compartilhados).
 # Imagens fixadas por tag e digest (OWASP A03): a base só muda por commit. Atualize os dois juntos.
-FROM mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:75e4e163eab3277548a21815b44d3ac4aef3ecfd86150ab7543ba9074555dc2e AS build
 WORKDIR /src
 COPY Directory.Build.props Directory.Packages.props .editorconfig ./
 COPY cadastro-backend/src/ cadastro-backend/src/
 RUN dotnet publish cadastro-backend/src/Cadastro.Api -c Release -o /app
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.15@sha256:bfd912c83295ce66d4b706ebb8541b9f14259b0e76fbb88b2751f58ce2399d2e
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.16@sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4
 WORKDIR /app
 COPY --from=build /app .
 # Diretório das chaves do Data Protection (volume): do usuário da aplicação, que não é root.
