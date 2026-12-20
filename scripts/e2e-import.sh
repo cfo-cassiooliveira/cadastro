@@ -4,7 +4,7 @@
 # Keycloak/Mailpit/Legado, reenvio (409), idempotência, Keycloak parado no meio de um lote menor (retry/DLQ) e varredura
 # LGPD dos logs dos containers e dos payloads AMQP. Resultados numéricos em e2e/.artifacts/import-real/results.json.
 #
-# Pré-requisitos (ordem em docs/specs/002-uso-pelos-projetos/e2e-report.md): redes workspace-*; Legado (com .identity.yml e
+# Pré-requisitos (ordem em docs/user-imports.md, "Como rodar do zero"): redes workspace-*; Legado (com .identity.yml e
 # .data.yml), Keycloak provisionado (com Mailpit), RabbitMQ provisionado, Cadastro com
 # docker-compose.yml + .data.yml + .messaging.yml + .import.yml; migrations do esquema import aplicadas.
 # Roda no HOST (usa o CLI do Docker para parar o Keycloak, ler logs e medir memória) com o Playwright de e2e/node_modules.

@@ -2,7 +2,7 @@
 
 **Specs**
 - 001 Migração Keycloak (em implementação) — specs/001-migracao-keycloak/summary.md
-- 002 Importação em lote 1x1 (C2-C5 no Cadastro: upload, lote, consultas, outbox, relay e consumidor) — ../rabbitmq/docs/specs/002-uso-pelos-projetos/spec.md; contratos de API em docs/reference.md
+- 002 Importação em lote 1x1 (C2-C5 no Cadastro: upload, lote, consultas, outbox, relay e consumidor) — ../rabbitmq/docs/specs/002-uso-pelos-projetos/summary.md; contratos de API em docs/reference.md
 - Importação em lote: guia, fluxo, como rodar e resultados — user-imports.md
 
 **ADRs**
