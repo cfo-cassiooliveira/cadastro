@@ -28,7 +28,7 @@ docs/specs/              Spec 001 (migração para o Keycloak)
 dotnet build Cadastro.slnx --nologo -v q -warnaserror      # silencioso; se falhar, repita sem -v q
 dotnet test --solution Cadastro.slnx --no-logo -v q
 dotnet format Cadastro.slnx --verify-no-changes -v q
-cd cadastro-frontend && npm ci --silent --no-audit --no-fund && npx ng test --watch=false && npx ng lint && npm run lint:styles && npx ng build
+cd cadastro-frontend && npm ci --silent --no-audit --no-fund && npx ng test --watch=false && npx ng lint && npm run lint:styles && npx prettier --check "src/**/*.{ts,html,scss}" && npx ng build
 ./scripts/generate-env.sh && ./scripts/identity-network.sh # .env (segredo do ../keycloak/.env, chave de log do ../legado/.env) e rede
 ./scripts/migrate-import-db.sh                              # migrations do esquema import (login cadastro_migrator; ADR-0007)
 docker compose up -d --build                               # http://localhost:4300 (Keycloak de pé em ../keycloak)
